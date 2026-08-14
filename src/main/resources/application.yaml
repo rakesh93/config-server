@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: CONFIG-SERVER
+
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/rakesh93/microservice-configuration-file.git
+          default-label: main
+
+server:
+  port: 8088
